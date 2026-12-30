@@ -1,8 +1,8 @@
 class SyncExif < Formula
   desc "Apply camera metadata from XMP/XML sidecars to scanned film negatives"
   homepage "https://github.com/jabou/sync-exif"
-  url "https://github.com/jabou/sync-exif/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "f31b33759189a9309ff94fe55e9464d37bf3b3f281ed7ad5bf1205159e43ca51"
+  url "https://github.com/jabou/sync-exif/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "b59e046dde0bd2dd062334a649840c429d53305a275ed9d6f93ccb50ea7a9981"
   license "MIT"
 
   depends_on "bash"
@@ -13,6 +13,6 @@ class SyncExif < Formula
   end
 
   test do
-    assert_match "sync-exif 0.2.1", shell_output("#{bin}/sync-exif --version")
+    assert_match "sync-exif 0.3.0", shell_output("#{bin}/sync-exif --version")
   end
 end
