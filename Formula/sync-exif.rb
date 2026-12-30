@@ -2,7 +2,7 @@ class SyncExif < Formula
   desc "Apply camera metadata from XMP/XML sidecars to scanned film negatives"
   homepage "https://github.com/jabou/sync-exif"
   url "https://github.com/jabou/sync-exif/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "b59e046dde0bd2dd062334a649840c429d53305a275ed9d6f93ccb50ea7a9981"
+  sha256 "8d8a76256344f7410be25f7320857c83ea2ada820f5781203800e66a25dc8934"
   license "MIT"
 
   depends_on "bash"
